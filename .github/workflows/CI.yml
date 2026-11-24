@@ -37,5 +37,8 @@ jobs:
       projectOrSolution: 'src/Basilisque.Base.Service.slnx'
       # sonarProjectKey: 'basilisque-framework_Base.Service'
       # sonarOrganization: 'basilisque-framework'
+      dotNetVersion: |
+        10.0.x
+        11.0.x
       runDotnetPack: true
     secrets: inherit
