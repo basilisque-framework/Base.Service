@@ -20,7 +20,7 @@
 
   <!-- define NuGet package versions -->
   <ItemGroup>
-    <PackageVersion Include="Basilisque.CommonFrameworkBuild" Version="2.0.0-RC00015" />
+    <PackageVersion Include="Basilisque.CommonFrameworkBuild" Version="2.0.0" />
     <PackageVersion Include="Basilisque.DependencyInjection" Version="1.1.0-RC00026" />
     <PackageVersion Include="Basilisque.Base.API" Version="1.0.0-Preview00003" />
 
